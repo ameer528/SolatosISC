@@ -1,6 +1,18 @@
 import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { ArrowUpRight, ArrowRight, Menu, X, Phone, MapPin, Instagram, Check, Plus, Minus, Sparkles, Clock3, Utensils, ChefHat, Send } from 'lucide-react';
+
+import {
+  ArrowUpRight,
+  ArrowRight,
+  Menu,
+  X,
+  Phone,
+  MapPin,
+  Check,
+  Sparkles,
+  Send
+} from "lucide-react";
+
 import './styles.css';
 
 const PHONE = '2348027011291';
